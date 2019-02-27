@@ -26,5 +26,5 @@ repopick 241779 # sdk: Change night/day mode transition behavior
 
 # frameworks/av
 repopick 241802 # Revert "effects: fix volume burst on pause/resume with AudioFX"
---repopick 242409 # stagefright: add changes related to high-framerates in CameraSource-- (Merged)
+~~repopick 242409 # stagefright: add changes related to high-framerates in CameraSource~~ (Merged)
 ```
