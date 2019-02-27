@@ -16,7 +16,7 @@
 
 # bionic
 pushd bionic
-git fetch https://github.com/LineageOS/android_bionic.git lineage-16.0 --depth=15.
+git fetch https://github.com/LineageOS/android_bionic.git lineage-16.0 --depth=15--
 git revert 82bcdd6 e4c8e3d # might cause regressions
 
 popd
