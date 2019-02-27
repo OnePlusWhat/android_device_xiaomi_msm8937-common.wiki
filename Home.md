@@ -11,7 +11,7 @@
 </manifest>
 ```
 ----
-```
+```bash
 . build/envsetup.sh
 
 # bionic
