@@ -9,6 +9,7 @@
     <project path="vendor/xiaomi" name="nichcream/proprietary_vendor_xiaomi" remote="github" revision="lineage-16.0" />
 </manifest>
 ```
+**LineageOS**
 ```xml
 <project path="packages/resources/devicesettings" name="LineageOS/android_packages_resources_devicesettings" remote="github" revision="lineage-16.0" />
 ```
